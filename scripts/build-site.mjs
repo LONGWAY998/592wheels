@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const templateRoot = path.join(root, 'templates', 'site');
+const assetVersion = '20260707-fluid-mobile';
 const csvDataPath = path.join(root, 'data', 'products.csv');
 const jsonDataPath = path.join(root, 'data', 'products.json');
 const uploadRoot = path.join(root, '_upload', 'products');
@@ -768,7 +769,7 @@ function renderPage(page) {
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="${assetPrefix}assets/css/style.css">
+  <link rel="stylesheet" href="${assetPrefix}assets/css/style.css?v=${assetVersion}">
 
   <!-- Favicon -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='0' fill='%231a1a1a'/><text x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='900' font-size='14' fill='%23c7512e'>5</text></svg>">
@@ -782,7 +783,7 @@ ${renderFooter(page)}
 
   <button class="back-to-top" aria-label="Back to top">&#8593;</button>
 
-  <script src="${assetPrefix}assets/js/main.js"></script>
+  <script src="${assetPrefix}assets/js/main.js?v=${assetVersion}"></script>
 </body>
 </html>
 `;
