@@ -1,0 +1,102 @@
+批量产品填写模板
+================
+
+使用方法：
+复制下面的产品块。一个产品复制一块。
+把右边内容改成你的产品资料。
+填好后发给我，并告诉我：帮我批量更新产品。
+
+
+产品 1
+------
+是否发布：yes
+产品网址名：rs10-forged
+产品详情页标题：RS10 Forged Wheel
+产品列表页短标题：RS10 Forged
+产品分类：wheels
+产品小分类：Monoblock Forged
+详情页价格：From $1,680
+列表页价格：$1,680
+标签：New
+产品介绍：这里写产品介绍
+材质：6061-T6 Forged Aluminum
+结构：Monoblock (1-Piece)
+尺寸：18"-22"
+宽度：8J-12J
+表面处理：Custom
+重量：Contact for exact weight
+产品特点：12,000-ton forged|FEA optimized|Custom offsets available
+图片文件夹名：rs10-forged
+封面图片：可留空
+
+
+产品 2
+------
+是否发布：yes
+产品网址名：rs11-forged
+产品详情页标题：RS11 Forged Wheel
+产品列表页短标题：RS11 Forged
+产品分类：wheels
+产品小分类：2-Piece Forged
+详情页价格：From $1,980
+列表页价格：$1,980
+标签：
+产品介绍：这里写产品介绍
+材质：6061-T6 Forged Aluminum
+结构：2-Piece
+尺寸：18"-24"
+宽度：8J-14J
+表面处理：Custom
+重量：Contact for exact weight
+产品特点：Forged center|Custom lip depth|Custom offsets available
+图片文件夹名：rs11-forged
+封面图片：可留空
+
+
+产品 3
+------
+是否发布：yes
+产品网址名：rs12-forged
+产品详情页标题：RS12 Forged Wheel
+产品列表页短标题：RS12 Forged
+产品分类：wheels
+产品小分类：3-Piece Forged
+详情页价格：From $2,480
+列表页价格：$2,480
+标签：
+产品介绍：这里写产品介绍
+材质：6061-T6 Forged Aluminum
+结构：3-Piece
+尺寸：18"-24"
+宽度：8J-15J
+表面处理：Custom
+重量：Contact for exact weight
+产品特点：Three-piece forged construction|Custom lip and hardware|Custom offsets available
+图片文件夹名：rs12-forged
+封面图片：可留空
+
+
+图片怎么放
+----------
+
+如果图片文件夹名是：
+rs10-forged
+
+图片就放到：
+_upload/images/rs10-forged/
+
+建议图片命名：
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+
+也可以带产品名字：
+RS10-01.jpg
+RS10-02.jpg
+RS10-03.jpg
+
+封面图片可以留空。
+留空时，网站会自动读取这个文件夹里的全部图片。
+默认会优先把文件名最后是 01 的图片当成封面图片。
+图片会按照文件名最后两位数字自动排序，比如 01、02、03。

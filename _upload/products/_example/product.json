@@ -1,0 +1,30 @@
+{
+  "slug": "sample-new-wheel",
+  "name": "Sample New Wheel",
+  "cardName": "Sample New Wheel",
+  "category": "wheels",
+  "subcategory": "Monoblock Forged",
+  "price": "From $1,680",
+  "cardPrice": "$1,680",
+  "badge": "New",
+  "description": "Replace this text with the product description. Put product photos in this same folder, then list their file names in images.",
+  "specs": {
+    "Material": "6061-T6 Forged Aluminum",
+    "Construction": "Monoblock (1-Piece)",
+    "Sizes": "18\"-22\"",
+    "Widths": "8J-12J",
+    "Finish": "Custom",
+    "Weight": "Contact for exact weight"
+  },
+  "features": [
+    "12,000-ton forged",
+    "FEA optimized",
+    "Custom offsets available"
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg"
+  ],
+  "draft": true
+}

@@ -1,0 +1,93 @@
+最简单的新增产品方法
+======================
+
+如果你不想直接改表格，可以打开：
+新产品填写模板.txt
+
+它是左边中文说明、右边填写内容的格式。你填好后发给我，我来帮你放进表格。
+
+如果一次要上传多个产品，可以打开：
+批量产品填写模板.txt
+
+一个产品填一块，填好后发给我，我来帮你批量导入。
+
+你以后只需要做 3 件事：
+
+1. 打开这个表格：
+   data/products.csv
+
+2. 在最后新增一行产品资料。
+   最常改的栏目是：
+
+   publish      是否发布，写 yes 才会显示
+   slug         产品网址名，用英文小写，比如 new-wheel
+   name         产品详情页大标题
+   cardName     列表页短标题
+   price        详情页价格，比如 From $1,680
+   cardPrice    列表页价格，比如 $1,680
+   badge        标签，比如 New，可以留空
+   description  产品介绍
+   material     材质
+   construction 结构
+   sizes        尺寸
+   widths       宽度
+   finish       表面处理
+   weight       重量
+   features     产品特点，多条用 | 隔开
+   imageFolder  图片文件夹名
+   images       封面图片，可以留空
+
+3. 如果有图片，把图片放到：
+   _upload/images/产品文件夹名/
+
+   例子：
+   _upload/images/new-wheel/01.jpg
+   _upload/images/new-wheel/02.jpg
+   _upload/images/new-wheel/03.jpg
+
+   然后表格里这样写：
+   imageFolder = new-wheel
+   images = 01.jpg
+
+   也可以用更清楚的名字，比如：
+   front.jpg
+
+   更简单的方法：
+   封面图片可以留空。
+   只要 imageFolder 写 new-wheel，网站会自动读取：
+   _upload/images/new-wheel/
+   里面的所有图片。
+
+   自动读取时，图片会按文件名顺序显示。
+   封面默认使用：
+   01.jpg
+   也可以是：
+   01.png
+   01.webp
+   或者：
+   RS10-01.jpg
+   RS10-01.png
+   RT88 01.jpg
+   RT8801.jpg
+
+   其他图片建议命名成：
+   02.jpg
+   03.jpg
+   04.jpg
+   或者：
+   RS10-02.jpg
+   RS10-03.jpg
+   RS10-04.jpg
+   RT88 02.jpg
+   RT88 03.jpg
+   RT88 04.jpg
+
+最后告诉我：
+帮我更新产品
+
+我会帮你生成网站。
+
+注意：
+- 没有图片也可以发布，会显示临时占位图。
+- 不想发布的产品，把 publish 改成 no。
+- slug 不要用中文，不要有空格，用英文和横线。

@@ -1,0 +1,160 @@
+[
+  {
+    "slug": "gt-series-monoblock",
+    "name": "GT-Series Monoblock Forged Wheel",
+    "cardName": "GT-Series Monoblock",
+    "category": "wheels",
+    "subcategory": "Monoblock Forged",
+    "price": "From $1,480",
+    "cardPrice": "$1,480",
+    "badge": "",
+    "description": "Our flagship GT-Series monoblock wheel is CNC-machined from a single block of 6061-T6 forged aluminum. Engineered for maximum strength and minimum weight, the GT-Series features an aggressive split-spoke design optimized for brake cooling and structural rigidity.",
+    "specs": {
+      "Material": "6061-T6 Forged Aluminum",
+      "Construction": "Monoblock (1-Piece)",
+      "Sizes": "18\"-22\"",
+      "Widths": "7J-13J",
+      "Finish": "Custom (28+ options)",
+      "Weight": "~18-24 lbs"
+    },
+    "features": [
+      "12,000-ton forged",
+      "FEA optimized",
+      "JWL/VIA certified",
+      "Lifetime structural warranty",
+      "Custom offsets available"
+    ],
+    "images": []
+  },
+  {
+    "slug": "rs-series-2piece",
+    "name": "RS-Series 2-Piece Forged Wheel",
+    "cardName": "RS-Series 2-Piece",
+    "category": "wheels",
+    "subcategory": "2-Piece Forged",
+    "price": "From $1,980",
+    "cardPrice": "$1,980",
+    "description": "A modular 2-piece forged wheel with a precision-machined center and performance-focused outer barrel. Built for custom fitments, aggressive stance, and refined street performance.",
+    "specs": {
+      "Material": "6061-T6 Forged Aluminum",
+      "Construction": "2-Piece",
+      "Sizes": "18\"-24\"",
+      "Widths": "8J-14J",
+      "Finish": "Custom (28+ options)",
+      "Weight": "~20-27 lbs"
+    },
+    "features": [
+      "Forged center with modular barrel",
+      "Custom lip depth",
+      "FEA optimized",
+      "JWL/VIA certified",
+      "Custom offsets available"
+    ],
+    "images": []
+  },
+  {
+    "slug": "lms-series-3piece",
+    "name": "LMS-Series 3-Piece Forged Wheel",
+    "cardName": "LMS-Series 3-Piece",
+    "category": "wheels",
+    "subcategory": "3-Piece Forged",
+    "price": "From $2,480",
+    "cardPrice": "$2,480",
+    "badge": "New",
+    "description": "A motorsport-inspired 3-piece forged wheel made for customers who want maximum customization. Separate center, inner barrel, and outer lip options make it ideal for show builds and precision fitments.",
+    "specs": {
+      "Material": "6061-T6 Forged Aluminum",
+      "Construction": "3-Piece",
+      "Sizes": "18\"-24\"",
+      "Widths": "8J-15J",
+      "Finish": "Custom center, lip, and hardware",
+      "Weight": "~21-29 lbs"
+    },
+    "features": [
+      "Three-piece forged construction",
+      "Custom lip and hardware finishes",
+      "Rebuildable modular design",
+      "FEA optimized",
+      "Custom offsets available"
+    ],
+    "images": []
+  },
+  {
+    "slug": "deep-concave-monoblock",
+    "name": "Deep Concave Monoblock Forged Wheel",
+    "cardName": "Deep Concave Monoblock",
+    "category": "wheels",
+    "subcategory": "Monoblock Forged",
+    "price": "From $1,680",
+    "cardPrice": "$1,680",
+    "description": "A deep concave monoblock forged wheel designed for wide-body and performance fitments. The sculpted profile adds visual depth while preserving strength and brake clearance.",
+    "specs": {
+      "Material": "6061-T6 Forged Aluminum",
+      "Construction": "Monoblock (1-Piece)",
+      "Sizes": "19\"-24\"",
+      "Widths": "9J-14J",
+      "Finish": "Custom (28+ options)",
+      "Weight": "~19-26 lbs"
+    },
+    "features": [
+      "Deep concave face profile",
+      "Large brake clearance",
+      "12,000-ton forged blank",
+      "FEA optimized",
+      "Custom offsets available"
+    ],
+    "images": []
+  },
+  {
+    "slug": "aerodisc-forged",
+    "name": "Aerodisc Forged Wheel Set",
+    "cardName": "Aerodisc Forged Set",
+    "category": "wheels",
+    "subcategory": "Monoblock Forged",
+    "price": "From $2,280",
+    "cardPrice": "$2,280",
+    "description": "A forged aerodisc wheel set with a clean performance look and a smooth face profile. Designed for premium builds that need a bold visual statement and custom fitment options.",
+    "specs": {
+      "Material": "6061-T6 Forged Aluminum",
+      "Construction": "Forged Aerodisc",
+      "Sizes": "18\"-24\"",
+      "Widths": "8J-13J",
+      "Finish": "Custom painted or polished",
+      "Weight": "~20-28 lbs"
+    },
+    "features": [
+      "Aerodisc-inspired face",
+      "Custom finishes available",
+      "Precision CNC-machined",
+      "FEA optimized",
+      "Custom offsets available"
+    ],
+    "images": []
+  },
+  {
+    "slug": "motorsport-lightweight",
+    "name": "Motorsport Lightweight Forged Wheel",
+    "cardName": "Motorsport Lightweight",
+    "category": "wheels",
+    "subcategory": "Monoblock Forged",
+    "price": "From $1,880",
+    "cardPrice": "$1,880",
+    "description": "A lightweight forged wheel focused on track performance, stiffness, and reduced rotating mass. The open spoke profile supports brake cooling while keeping the design clean and functional.",
+    "specs": {
+      "Material": "6061-T6 Forged Aluminum",
+      "Construction": "Monoblock (1-Piece)",
+      "Sizes": "18\"-21\"",
+      "Widths": "8J-12J",
+      "Finish": "Custom (28+ options)",
+      "Weight": "~17-22 lbs"
+    },
+    "features": [
+      "Lightweight motorsport profile",
+      "Brake cooling spoke layout",
+      "FEA optimized",
+      "JWL/VIA certified",
+      "Custom offsets available"
+    ],
+    "images": []
+  }
+]

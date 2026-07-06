@@ -1,0 +1,58 @@
+新产品填写模板
+================
+
+你可以复制下面这一段，把右边内容改成你的产品资料，然后发给我。
+
+是否发布：yes
+产品网址名：rs10-forged
+产品详情页标题：RS10 Forged Wheel
+产品列表页短标题：RS10 Forged
+产品分类：wheels
+产品小分类：Monoblock Forged
+详情页价格：From $1,680
+列表页价格：$1,680
+标签：New
+产品介绍：这里写产品介绍
+材质：6061-T6 Forged Aluminum
+结构：Monoblock (1-Piece)
+尺寸：18"-22"
+宽度：8J-12J
+表面处理：Custom
+重量：Contact for exact weight
+产品特点：12,000-ton forged|FEA optimized|Custom offsets available
+图片文件夹名：rs10-forged
+封面图片：可留空
+
+
+怎么放图片
+----------
+
+如果图片文件夹名写的是：
+rs10-forged
+
+那图片就放到：
+_upload/images/rs10-forged/
+
+图片可以命名成：
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+
+也可以带产品名字：
+RS10-01.jpg
+RS10-02.jpg
+RS10-03.jpg
+
+封面图片这一项可以留空。
+留空时，我会自动读取这个文件夹里的全部图片。
+默认会优先把文件名最后是 01 的图片当成封面图片。
+图片会按照文件名最后两位数字自动排序，比如 01、02、03。
+
+
+最简单用法
+----------
+
+1. 把图片放进 _upload/images/产品文件夹名/
+2. 复制上面的模板，改右边内容
+3. 发给我，然后说：帮我更新产品
