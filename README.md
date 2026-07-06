@@ -30,3 +30,12 @@ npm run build
 
 The build reads page templates from `templates/site` and generates the live HTML files.
 
+## GitHub Updates
+
+Only push to GitHub when the site owner explicitly says to push.
+
+When pushing is requested, run:
+
+```powershell
+.\scripts\push-update.ps1 "Update site"
+```
